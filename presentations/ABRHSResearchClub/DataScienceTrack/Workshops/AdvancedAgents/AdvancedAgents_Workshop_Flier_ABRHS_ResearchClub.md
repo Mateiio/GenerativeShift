@@ -6,28 +6,29 @@
 
 Welcome to the "Advanced AI Agents Workshop", scheduled to take place on [Month Day, Year], within the Data Science track of the ABRHS Research Club.
 
-**Workshop Objective:** The next step after Intro to AI Agents. Real agents have many tools, and part of their job is picking the right one. Participants will give the simplest agent a second tool and watch its LLM decide which tool to use at each step, in about 40 lines of Python. It runs in Google Colab with Colab's built-in LLM: free, no API key and nothing to install.
+**Workshop Objective:** The next step after Intro to AI Agents. The Intro agent did a job one line of Python could do; this time the agent gets a real job. Participants will build an agent that plans a beach day from real weather forecasts: an LLM chooses which towns to check, a weather tool looks them up, and the LLM weighs the results and gives its advice. It's about 40 lines of Python and runs in Google Colab with Colab's built-in LLM and a free weather service: no API key and nothing to install.
 
 **Workshop Outline:**
 
-**A Harder Goal:**
+**A Real Job for an Agent:**
 
-* The new goal: a city that's warm and dry
-* Why one tool isn't enough anymore
+* Why the Intro agent didn't need an LLM
+* A request in plain English that code alone can't answer
 
 **The Agent:**
 
-* Two tools, two sets of notes, and an LLM that picks the tool
-* See which checks the LLM skips
+* The same five parts, with a real weather tool
+* Watch the LLM choose which towns to check
 
 **Try It Yourself:**
 
-* Change the weather and watch the LLM's choices change
-* Challenge: add a third tool
+* Change the request and the agent does a new job
+* Challenge: give the tool more weather data
 
-**Tools in Real AI Agents:**
+**Why This Needs an LLM:**
 
-* How a language model learns about its tools and picks one
+* What the LLM does, what the tool does, and what plain code does
+* Where the agent can still go wrong
 
 **Prerequisites:**
 
