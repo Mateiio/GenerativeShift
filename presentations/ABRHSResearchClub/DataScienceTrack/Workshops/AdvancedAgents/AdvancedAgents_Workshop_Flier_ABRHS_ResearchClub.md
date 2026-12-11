@@ -2,9 +2,9 @@
 
 **Workshop Title:** Advanced AI Agents Workshop
 
-**Workshop Date:** [Day of the week, Month Day, Year]
+**Workshop Date:** Tuesday, December 22, 2026
 
-Welcome to the "Advanced AI Agents Workshop", scheduled to take place on [Month Day, Year], within the Data Science track of the ABRHS Research Club.
+Welcome to the "Advanced AI Agents Workshop", scheduled to take place on December 22, 2026, within the Data Science track of the ABRHS Research Club.
 
 **Workshop Objective:** The next step after Intro to AI Agents. The Intro agent did a job one line of Python could do; this time the agent gets a real job. Participants will build an agent that plans a beach day from real weather forecasts: an LLM chooses which towns to check, a weather tool looks them up, and the LLM weighs the results and gives its advice. It's about 40 lines of Python and runs in Google Colab with Colab's built-in LLM and a free weather service: no API key and nothing to install.
 
